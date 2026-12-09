@@ -29,7 +29,7 @@ source .venv/bin/activate
 ```
 Then install dependencies using the command below.
 ```
-pip install -r requirements.txt
+pip install -r dependencies
 ```
 To run the server use the command below.
 ```
