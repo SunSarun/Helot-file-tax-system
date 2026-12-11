@@ -1,10 +1,13 @@
-import App.css
+import logo from './assets/logo.webp'
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-                <img className="logo" src="./assets/logo.webp" alt="" />
+      <h1>
+          Welcome to Helot.
+      </h1>
+      <div>
+                <img src={logo} alt="" />
+      </div>
     </>
   )
 }
